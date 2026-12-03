@@ -9,4 +9,4 @@ production (~40k lines of TypeScript, built solo).
 I also build my own tools when the workflow gets in the way: a DOM-to-Figma
 converter, and two native macOS utilities I use every day.
 
-**Portfolio:** [port-km.vercel.app](https://port-km.vercel.app) 🔭
+**Portfolio:** [kmdesign.dev](https://kmdesign.dev) 🔭
